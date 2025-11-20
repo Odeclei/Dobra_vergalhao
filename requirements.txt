@@ -1,0 +1,4 @@
+psycopg2==2.9.10
+PyQt6==6.9.1
+pyqt6_sip==13.10.2
+python_bcrypt==0.3.2

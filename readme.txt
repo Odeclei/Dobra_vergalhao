@@ -1,0 +1,1 @@
+Baixe o arquivo zip da página do Sourceforce . Descompacte o arquivo zip e copie-o release\\Windows\\Win64\\snap7.dllpara algum lugar no PATH do seu sistema, por exemplo %systemroot%\System32\. Como alternativa, você pode copiar o arquivo para algum lugar no seu sistema de arquivos e ajustar o PATH do sistema.
